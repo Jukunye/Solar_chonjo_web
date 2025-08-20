@@ -24,6 +24,8 @@ import {
   ChevronLeft,
   ChevronRight,
   Home,
+  Sunset,
+  Flower,
 } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
@@ -126,11 +128,12 @@ export default function DashboardLayout({
               href="/admin"
               className="flex items-center gap-2 font-semibold"
             >
+              <Flower size={20} className="text-primary" />
               <span className="text-lg">Solar Admin</span>
             </Link>
           ) : (
-            <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-              <span className="text-white font-bold text-sm">SA</span>
+            <div>
+              <Flower size={20} className="text-primary" />
             </div>
           )}
           <Button
